@@ -4,6 +4,22 @@ Sistema de gerenciamento de locadora de carros. Plataforma completa para aluguel
 
 ---
 
+## 📸 Telas
+
+| Login | Dashboard |
+|---|---|
+| ![Login](docs/screenshots/01-login.jpeg) | ![Dashboard](docs/screenshots/02-dashboard.jpeg) |
+| **Clientes** | **Veículos** |
+| ![Clientes](docs/screenshots/03-clientes.jpeg) | ![Veículos](docs/screenshots/04-veiculos.jpeg) |
+| **Nova locação** | **Relatórios** |
+| ![Nova locação](docs/screenshots/05-nova-locacao.jpeg) | ![Relatórios](docs/screenshots/06-relatorios.jpeg) |
+
+### Diagrama de classes
+
+![Diagrama de classes](docs/diagrama-de-classes.jpeg)
+
+---
+
 ## 🏗️ Arquitetura
 
 ### Visão Geral
